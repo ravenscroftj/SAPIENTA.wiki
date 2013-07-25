@@ -1,0 +1,1 @@
+This page explains how to configure SAPIENTA for general commandline use as a paper annotation system.
