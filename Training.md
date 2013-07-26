@@ -1,8 +1,13 @@
-In its current incarnation (as inherited from Christoph) the training system doesn't do much in the way of preprocessing. That is:
+# Training SAPIENTA for Python
 
-* No lemmatization (I've started [developing](wiki/lemmatization) a solution for this):
-    * The commandline version of CandC supports lemmatization through `pos` but the web client doesn't offer this functionality
-    * Perl version of SAPIENTA uses `morpha` as part of the lemmatization process. Again, this is not currently done in the python code.
-* No n-gram extraction (i.e. choosing most frequent ngrams and only using those in the model)
+Currently SAPIENTA supports two primary machine learning mechanisms:
 
-There is no intelligent way to cross-train the data since the R code for choosing which papers should go in which folds has not been ported over and no wrapper has been provided. I have knocked together a script that reads foldTable.csv and extracts fold information from that. The most desirable solution would be a reimplementation of the fold generation script (currently written in R) in python.
+* There is full support for CRFs via the [crfsuite](https://github.com/chokkan/crfsuite) module.
+* (Experimental) Support for SVMs is underway using the libsvm Python wrapper.
+* Feature data can also be exported using the SVMLight format although this is experimental also.
+
+The SAPIENTA machine learning training/testing framework currently works in three phases:
+
+ * Preprocessing is carried out - during this stage, all testing and training data is read in, features are extracted (this involves using the C&C server to lemmatize and POS tag the data and the ngrams module is used to collect statistics about ngram frequency and help in selecting which ngrams to use as features).
+ * Feature selection is carried out - the LocalMaxAber algorithm is used to determine which unigrams and bigrams should be used as features and stopwords can be filtered out at this stage also.
+ * The third stage is the actual training of the model. The pre-cached features from phase one are loaded into memory and fed into crsuite or libsvm. Ngrams that were not picked during stage 2 are ignored.
