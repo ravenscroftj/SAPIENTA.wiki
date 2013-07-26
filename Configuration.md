@@ -13,3 +13,6 @@ Below is an example configuration file for default use of SAPIENTA as a commandl
     SAPIENTA_STOPWORDS_LIST = "/path/to/written.num.o5"
 
 That's all you need for local commandline annotation. You should be able to run `pdfxconv -a` against any valid SciXML, PubMedDTD or PDF scientific paper.
+
+## Web interface and server
+If you want to run SAPIENTA as a web service, you might want to [read this](wiki/ServerConfiguration)
