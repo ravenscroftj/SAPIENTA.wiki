@@ -6,7 +6,7 @@ Currently SAPIENTA supports two primary machine learning mechanisms:
 * (Experimental) Support for SVMs is underway using the libsvm Python wrapper.
 * Feature data can also be exported using the SVMLight format although this is experimental also.
 
-## Using the training script.
+## Using the training scripts
 
 ### crossval.py
 
@@ -19,6 +19,16 @@ Crossval can also allows you to specify which features to use or hold out of the
     python crossval.py --features ngrams,verbs,triples /path/to/foldTable.csv
 
 The full list of features is currently: ngrams, verbs, verbclass, verbpos, passive, triples, relations, positions. The script will fail if an invalid feature is passed as part of this argument.
+
+The crossval.py script will automatically generate a number of log files in the corpus directory as well as a model for each fold.
+
+The script generates CSV files detailing the f-measure for each class within each fold and the overall accuracy of the classifier. It also produces microaveraged results for all folds. These files also appear in the corpus directory. 
+
+### train.py
+
+train.py is used to train a standard model for an entire directory of papers (as opposed to crossval.py which is used specifically to hold folds of papers out of the model and test accuracy). 
+
+Train requires two positional arguments: the name of the directory containing all of the papers to be used in the model and the name of a model file. It also supports the features option as discussed above.
 
 ## Training Mechanism breakdown
 
