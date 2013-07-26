@@ -20,7 +20,7 @@ The coordinator module requires the following values to be set in the configurat
 
 * `COORD_ADDRESS` - the IP address or hostname that the coordinator server should listen on, by default 0.0.0.0 will listen on all outgoing interfaces.
 *  `COORD_PORT` - the TCP port that the coordinator server should listen on, by default 1234 is used.
-* `OUTPUT_DIR` - this is the directory to which annotated papers are written. It is recommended that this path is on a storage device with a lot of free space and that the directory is regularly purged (via the use of a cron job or similar).
+* `OUTPUT_DIRECTORY` - this is the directory to which annotated papers are written. It is recommended that this path is on a storage device with a lot of free space and that the directory is regularly purged (via the use of a cron job or similar).
 
 The coordinator port and hostname to listen on can also be set on the commandline via the `--port` and `--host` options.
 
