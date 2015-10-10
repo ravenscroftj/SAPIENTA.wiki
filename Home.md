@@ -3,6 +3,25 @@
 
 SAPIENTA is currently going through a transformation into a set of [containerised](https://www.docker.com/) microservices that communicate over a [RabbitMQ](https://www.rabbitmq.com/) bus.
 
+## Users ##
+To use SAPIENTA - visit our existing hosted solution [here](http://sapienta.papro.org.uk)
+
+## Hosts ##
+
+If you want to host your own instance of SAPIENTA - or more likely are me in a couple of years time and have forgotten how to deploy SAPIENTA, look no further
+
+* todo
+* todo
+* todo
+
+## Developers ##
+
+If you want to develop or make changes to the services that are integrated into SAPIENTA then you'll need to pay close attention to the following:
+
+* todo
+* todo
+* todo
+
 **nb: the rest of this page is for the old pipeline**
 
 -------
