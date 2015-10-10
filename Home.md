@@ -1,9 +1,11 @@
-Welcome to the SAPIENTA wiki!
+# Welcome to the SAPIENTA wiki! #
 
 
 SAPIENTA is currently going through a transformation into a set of [containerised](https://www.docker.com/) microservices that communicate over a [RabbitMQ](https://www.rabbitmq.com/) bus.
 
 **nb: the rest of this page is for the old pipeline**
+
+-------
 
 Read an extensive installation guide for SAPIENTA [here](Installation) 
 
