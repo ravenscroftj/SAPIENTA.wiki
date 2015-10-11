@@ -18,9 +18,9 @@ If you want to host your own instance of SAPIENTA - or more likely are me in a c
 
 If you want to develop or make changes to the services that are integrated into SAPIENTA then you'll need to pay close attention to the following:
 
-* todo
-* todo
-* todo
+1. [Clone the repository](GitCloning)
+2. [BuildDeveloper](Build the project in developer mode)
+3. [BuildDocker](Build and publish docker images)
 
 **nb: the rest of this page is for the old pipeline**
 
