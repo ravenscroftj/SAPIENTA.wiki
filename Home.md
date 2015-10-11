@@ -10,9 +10,10 @@ To use SAPIENTA - visit our existing hosted solution [here](http://sapienta.papr
 
 If you want to host your own instance of SAPIENTA - or more likely are me in a couple of years time and have forgotten how to deploy SAPIENTA, look no further
 
-* todo
-* todo
-* todo
+* [Install docker](https://docs.docker.com/installation/)
+* [Install docker-compose](https://docs.docker.com/compose/#installation-and-set-up)
+* [Add SAPIENTA ca certificate](AddDockerCACert)
+* [Download and run docker-compose script](DockerComposeScript)
 
 ## Developers ##
 
