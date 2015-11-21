@@ -18,6 +18,9 @@ This guide should explain how to retrain the SAPIENTA pipeline using a new set o
 * A predictive model for CoreSC classification of sentences.
 
 
+#### Step 1: Data setup ####
+
+1. The training tools require your training data to be in XML format either SciXML or Pubmed DTD. The documents need to be in one directory (the tools do not handle subdirectories at this time).
 
 
 
