@@ -23,6 +23,10 @@ If you want to develop or make changes to the services that are integrated into 
 2. [Build the project in developer mode](BuildDeveloper)
 3. [Build and publish docker images](BuildDocker)
 
+## Training ##
+
+To retrain the pipeline read the [training](TrainingPipeline) page
+
 **nb: the rest of this page is for the old pipeline**
 
 -------
