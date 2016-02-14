@@ -1,4 +1,8 @@
- This guide assumes that you already have a trained annotation model ready for use. If you do not, you can [download one here](http://doku.jamesravenscroft.net/~james/sapienta_files/sapienta_model.tar.bz2). This model was trained using all of the papers in the [ART Corpus](http://www.aber.ac.uk/en/cs/research/cb/projects/art/art-corpus/). If you want to train your own model, have a look at [this document](Training) for some instructions and tips.
+ This guide assumes that you already have a trained annotation model ready for use. 
+
+If you do not, you can download [all_papers.model](https://www.dropbox.com/s/ghasw5691jxi9zl/all_papers.model?dl=0), [ngrams.pickle](https://www.dropbox.com/s/powx8lpjwkjlm3e/ngrams.pickle?dl=0) and [Kilgarrif#s BNC word frequency list (written.num.o5) here](ftp://ftp.itri.bton.ac.uk/bnc/written.num.o5)
+
+If you want to train your own model, have a look at [this document](Training) for some instructions and tips.
 
 You will also need a copy of Kilgarrif's BNC word frequency list for the stop-word filter. You can find this [here](ftp://ftp.itri.bton.ac.uk/bnc/written.num.o5)
 
