@@ -15,6 +15,10 @@ If you want to host your own instance of SAPIENTA - or more likely are me in a c
 * [Add SAPIENTA ca certificate](AddDockerCACert)
 * [Download and run docker-compose script](DockerComposeScript)
 
+## Configure ##
+
+How to [configure SAPIENTA](https://bitbucket.org/partridge/sapienta/wiki/Configuration) and make sure it knows where the various data models are.
+
 ## Developers ##
 
 If you want to develop or make changes to the services that are integrated into SAPIENTA then you'll need to pay close attention to the following:
