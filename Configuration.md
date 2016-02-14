@@ -1,10 +1,8 @@
  This guide assumes that you already have a trained annotation model ready for use. 
 
-If you do not, you can download [all_papers.model](https://www.dropbox.com/s/ghasw5691jxi9zl/all_papers.model?dl=0), [ngrams.pickle](https://www.dropbox.com/s/powx8lpjwkjlm3e/ngrams.pickle?dl=0) and [Kilgarrif#s BNC word frequency list (written.num.o5) here](ftp://ftp.itri.bton.ac.uk/bnc/written.num.o5)
+If you do not, you can download [all_papers.model](https://www.dropbox.com/s/ghasw5691jxi9zl/all_papers.model?dl=0), [ngrams.pickle](https://www.dropbox.com/s/powx8lpjwkjlm3e/ngrams.pickle?dl=0) and [written.num.o5](ftp://ftp.itri.bton.ac.uk/bnc/written.num.o5) from the respective links.
 
 If you want to train your own model, have a look at [this document](Training) for some instructions and tips.
-
-You will also need a copy of Kilgarrif's BNC word frequency list for the stop-word filter. You can find this [here](ftp://ftp.itri.bton.ac.uk/bnc/written.num.o5)
 
 Below is an example configuration file for default use of SAPIENTA as a commandline annotation system. It uses the Python annotation method by default (the Perl annotator is now obsolete).
 
