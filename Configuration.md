@@ -15,6 +15,6 @@ Below is an example configuration file for default use of SAPIENTA as a commandl
     SAPIENTA_STOPWORDS_LIST = "/path/to/written.num.o5"
     
     # C&C server location
-    https://bitbucket.org/partridge/sapienta/wiki/Configuration
+    SAPIENTA_CANDC_SOAP_LOCATION = "http://localhost:9004"
 
 That's all you need for local commandline annotation. You should be able to run `pdfxconv -a` against any valid SciXML, PubMedDTD or PDF scientific paper.
