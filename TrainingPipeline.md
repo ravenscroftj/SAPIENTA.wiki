@@ -19,7 +19,7 @@ This guide should explain how to retrain the SAPIENTA pipeline using a new set o
 * A predictive model for CoreSC classification of sentences - by default a CRF model but optionally an SVM model.
 
 
-#### Step 1: Data setup ####
+#### Retrain the CRF Algorithm ####
 
 1. The training tools require your training data to be in XML format either SciXML or Pubmed DTD. The documents need to be in one directory (the tools do not handle subdirectories at this time). The tool will create a cachedFeatures directory in your training corpus dir. This contains binary representations of all features from each XML paper. These files are big (usually about 10x bigger than the original XML) but save a lot of time if you want to retrain for cross validation or omit/include features or tweak the algorithm. If you need to use new features or change the representation of an existing feature in the model then you will need to delete the cachedFeatures directory contents.
 
